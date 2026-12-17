@@ -64,6 +64,30 @@
    "stopHookActive": false,
    "decision": "block",
    "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:39:15.133Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 9,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": true,
+   "decision": "block",
+   "reason": "9 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:39:16.619Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 9,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
   }
  ],
  "max": 3,
@@ -78,11 +102,11 @@
   "start": "2026-12-17T18:23:04.409Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "f23b1b2743addb9e:da39a3ee",
+ "roundKey": "f26bcc03b6a1aaa4:da39a3ee",
  "roundFree": true,
- "idleFree": false,
- "blockKey": "f23b1b2743addb9e:da39a3ee",
- "fp": "f23b1b2743addb9e",
+ "idleFree": true,
+ "blockKey": "f26bcc03b6a1aaa4:da39a3ee",
+ "fp": "f26bcc03b6a1aaa4",
  "page": "index.html",
  "found": {
   "fails": [
@@ -101,23 +125,6 @@
     ],
     "wheres": [
      "section#menu \"Menu and prices\""
-    ]
-   },
-   {
-    "check": "text-contrast",
-    "where": "section#menu > div.wrap > div.section-head--row.menu__head > p \"Prices in FCFA, each plate with one side\"",
-    "msg": "body text in #5a635b on #ebe5d6 reads 4.96:1 (needs 7:1)",
-    "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "text-contrast"
-    ],
-    "wheres": [
-     "section#menu > div.wrap > div.section-head--row.menu__head > p \"Prices in FCFA, each plate with one side\""
     ]
    },
    {
@@ -424,8 +431,8 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 64,
-   "layout": 3
+   "consistency": 65,
+   "layout": 4
   }
  },
  "open": [
@@ -444,23 +451,6 @@
    ],
    "wheres": [
     "section#menu \"Menu and prices\""
-   ]
-  },
-  {
-   "check": "text-contrast",
-   "where": "section#menu > div.wrap > div.section-head--row.menu__head > p \"Prices in FCFA, each plate with one side\"",
-   "msg": "body text in #5a635b on #ebe5d6 reads 4.96:1 (needs 7:1)",
-   "fix": "body text in the ink at 7:1 or more; grey (4.5:1 or more) only for captions and labels",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "text-contrast"
-   ],
-   "wheres": [
-    "section#menu > div.wrap > div.section-head--row.menu__head > p \"Prices in FCFA, each plate with one side\""
    ]
   },
   {
@@ -594,6 +584,6 @@
  ],
  "waived": [],
  "warnCount": 17,
- "at": "2026-12-17T18:37:57.478Z",
+ "at": "2026-12-17T18:39:16.619Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }

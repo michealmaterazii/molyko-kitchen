@@ -62,6 +62,12 @@
   .develop > img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
   @media (max-width: 1023px) { .develop { align-self: auto; aspect-ratio: 4 / 5; margin-top: var(--s-6); } .menu__small { display: none; } }
   @media (max-width: 639px) { .menu__groups { grid-template-columns: minmax(0, 1fr); } }
+  /* the place, trio: three sizes of one kitchen, tops on one line */
+  .trio__head { margin-bottom: 56px; }
+  .trio__head p { margin: 0; }
+  .trio { align-items: start; }
+  .trio__item { display: block; overflow: hidden; }
+  @media (max-width: 1023px) { .trio__item.span-5 { grid-column: 1 / -1; } .trio__item.span-4, .trio__item.span-3 { grid-column: span 6; } .trio__item .pl-photo { --pl-r: 1 !important; } .trio__item.span-5 .pl-photo { --pl-r: 1.3333 !important; } }
 </style>
 </head>
 <body>
@@ -161,6 +167,20 @@
           <a class="menu__small" href="#order"><figure class="pl-photo"><img src="assets/photos-mk/menu-bowls.webp" alt="Three bowls of soup beside a plate of fried fish and boiled plantain on marble" loading="lazy"></figure></a>
         </div>
         <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/photos-mk/menu-stew.webp" alt="A clay bowl of red beef stew beside a knife and fork on grey linen" width="1200" height="1500" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="kitchen" aria-labelledby="kitchen-h">
+    <div class="wrap">
+      <div class="section-head--row trio__head">
+        <h2 id="kitchen-h">Our kitchen</h2>
+        <p>Ndolé simmers with groundnut paste most of the morning. <a class="link" href="#menu">See the menu</a></p>
+      </div>
+      <div class="grid trio">
+        <a class="trio__item span-5" href="#menu"><figure class="pl-photo" style="--pl-r: .8"><img src="assets/photos-mk/kitchen-plating.webp" alt="A chef in whites garnishing a small plate with fresh herbs" loading="lazy"></figure></a>
+        <a class="trio__item span-4" href="#menu"><figure class="pl-photo" style="--pl-r: 1"><img src="assets/photos-mk/kitchen-pots.webp" alt="Stews and greens served in rows of clay pots" loading="lazy"></figure></a>
+        <a class="trio__item span-3" href="#menu"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/kitchen-room.webp" alt="A chef at the pass of a kitchen in low evening sun" loading="lazy"></figure></a>
       </div>
     </div>
   </section>
