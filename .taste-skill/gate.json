@@ -28,6 +28,30 @@
    "stopHookActive": true,
    "decision": "allow",
    "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-17T18:33:30.237Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 12,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "12 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:33:32.983Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 12,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
   }
  ],
  "max": 3,
@@ -42,14 +66,31 @@
   "start": "2026-12-17T18:23:04.409Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "89f5920704591072:da39a3ee",
+ "roundKey": "1bf65a4bab1e9ef1:da39a3ee",
  "roundFree": true,
  "idleFree": true,
- "blockKey": "89f5920704591072:da39a3ee",
- "fp": "89f5920704591072",
+ "blockKey": "1bf65a4bab1e9ef1:da39a3ee",
+ "fp": "1bf65a4bab1e9ef1",
  "page": "index.html",
  "found": {
   "fails": [
+   {
+    "check": "cta",
+    "where": "section#visit \"Visit\"",
+    "msg": "the last section before the footer ends with no button",
+    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "cta"
+    ],
+    "wheres": [
+     "section#visit \"Visit\""
+    ]
+   },
    {
     "check": "links",
     "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\"",
@@ -163,22 +204,6 @@
     ]
    },
    {
-    "check": "links",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\"",
-    "msg": "\"Visit\" goes to #visit, which is not on this page",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "links"
-    ],
-    "wheres": [
-     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\""
-    ]
-   },
-   {
     "check": "phone-number",
     "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
     "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
@@ -211,6 +236,22 @@
     ]
    },
    {
+    "check": "container-edges",
+    "where": "h2#visit-h \"Visit\"",
+    "msg": "the h2 starts 48px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+    "fix": "start the text on the container's left, or on the one split line every split shares",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "container-edges"
+    ],
+    "wheres": [
+     "h2#visit-h \"Visit\""
+    ]
+   },
+   {
     "check": "menu-toggle",
     "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
     "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
@@ -229,10 +270,51 @@
   ],
   "warns": [
    {
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Order on WhatsApp\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "hole",
+    "where": "section#visit > div.wrap.grid > div.visit.visit--card \"Visit Molyko Buea, South-West Region See\"",
+    "msg": "an empty band 200px tall across the card (34% of its height), with content above and below it",
+    "fix": "close the empty space: move the content together, or give the space the visual it lacks",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-set",
+    "where": "section#visit > div.wrap.grid > figure.pl-photo.pl-photo--end > img \"visit-room.webp\"",
+    "msg": "2 photographs in more than one look: saturation from 0.16 to 0.51; the odd one out is visit-room.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "nav-labels",
     "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\"",
     "msg": "4 entries of one menu go to the same place (#menu): \"Eru and water fufu3,500 FCFA\", \"Egusi with pounded yam4,000 FC\", \"Soya with suya pepper2,500 FCF\", \"Grilled fish with miondo6,000 \"",
     "fix": "give each menu entry its own target (its section, its tab, its page), or show fewer entries",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "fact-agree",
+    "where": "div.visit__cols > div.visit__col:nth-of-type(2) > dl.hours > dt:nth-of-type(3) \"Sun 12:00 to 21:00\"",
+    "msg": "the opening hours disagree for Sunday: \"Sun 12:00 to 21:00\" (12 to 21) against \"from 11:00, Tuesday to Sunday\" (11 on)",
+    "fix": "say each opening time once, or the same everywhere (a table of the week, and the same figures in the hero and the visit block)",
     "widths": [
      1440
     ],
@@ -249,12 +331,42 @@
     "from": "consistency"
    },
    {
+    "check": "assumed",
+    "where": "div.visit.visit--card > div.visit__cols:nth-of-type(2) > div.visit__col:nth-of-type(2) > dl.hours \"Tue to Thu 11:00 to 22:00 Fri and Sat 11\"",
+    "msg": "2 facts marked as assumed, for the report: \"Tue to Thu 11:00 to 22:00 Fri and Sat 11:00 to 23:30 Sun 12:\", \"1,000 FCFA\"",
+    "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "section-height",
     "where": "main#top",
-    "msg": "the page is 1 screens long (900px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+    "msg": "the page is 2 screens long (1800px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
     "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
     "widths": [
      1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "nav",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+    "msg": "the nav is lopsided: its last item ends 13px inside the content's edge (366px), while its first starts on the other edge",
+    "fix": "start the nav's first item and end its last on the content's two edges",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "proximity",
+    "where": "section#visit > div.wrap.grid > figure.pl-photo.pl-photo--end \"Visit Molyko Buea, South-West Region See\"",
+    "msg": "stacked at this width, the visual starts 22px under the text and buttons above it (\"Visit Molyko Buea, South-West \"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "widths": [
+     390
     ],
     "from": "consistency"
    },
@@ -271,11 +383,28 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 44,
+   "consistency": 55,
    "layout": 3
   }
  },
  "open": [
+  {
+   "check": "cta",
+   "where": "section#visit \"Visit\"",
+   "msg": "the last section before the footer ends with no button",
+   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "widths": [
+    1440,
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "cta"
+   ],
+   "wheres": [
+    "section#visit \"Visit\""
+   ]
+  },
   {
    "check": "links",
    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\"",
@@ -389,22 +518,6 @@
    ]
   },
   {
-   "check": "links",
-   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\"",
-   "msg": "\"Visit\" goes to #visit, which is not on this page",
-   "fix": "point every link at a real section, page or file",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "links"
-   ],
-   "wheres": [
-    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\""
-   ]
-  },
-  {
    "check": "phone-number",
    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
@@ -437,6 +550,22 @@
    ]
   },
   {
+   "check": "container-edges",
+   "where": "h2#visit-h \"Visit\"",
+   "msg": "the h2 starts 48px right of the container's left: every h1 and h2 starts on it, 2px either way (SR-6)",
+   "fix": "start the text on the container's left, or on the one split line every split shares",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "container-edges"
+   ],
+   "wheres": [
+    "h2#visit-h \"Visit\""
+   ]
+  },
+  {
    "check": "menu-toggle",
    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
    "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
@@ -454,7 +583,7 @@
   }
  ],
  "waived": [],
- "warnCount": 4,
- "at": "2026-12-17T18:27:44.016Z",
+ "warnCount": 11,
+ "at": "2026-12-17T18:33:32.983Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }

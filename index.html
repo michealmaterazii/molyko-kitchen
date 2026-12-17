@@ -41,12 +41,27 @@
 </style>
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js"><link rel="modulepreload" href="assets/moments/lib.js"><link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
 <style>
   /* the client's own logo in the split nav's centre */
   .nav__logo .logo { display: block; height: 34px; width: auto; }
   @media (max-width: 639px) { .nav__logo .logo { height: 28px; } }
   /* the visit panel stands as tall as the room photograph beside it */
   @media (min-width: 1024px) { #visit .visit--card { align-self: stretch; grid-template-rows: auto auto 1fr; } #visit .visit__rows { align-self: end; } }
+  /* the offer, tall-small: two menu groups and a small square at the left, the tall photograph developing at the right */
+  .menu__head { margin-bottom: 56px; }
+  .menu__head p { margin: 0; color: var(--muted); }
+  .menu__left { display: flex; flex-direction: column; justify-content: space-between; gap: var(--s-6); }
+  .menu__groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-5); }
+  .menu__group .t-label { margin: 0 0 12px; }
+  .rows .rows__name small { display: block; font-weight: 400; color: var(--muted); font-size: 16px; line-height: 24px; }
+  .menu__small { display: block; width: calc((100% - var(--s-5)) / 2); overflow: hidden; }
+  .menu__small .pl-photo { --pl-r: 1.3333; }
+  .develop { margin: 0; overflow: hidden; position: relative; align-self: stretch; }
+  .develop > img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+  @media (max-width: 1023px) { .develop { align-self: auto; aspect-ratio: 4 / 5; margin-top: var(--s-6); } .menu__small { display: none; } }
+  @media (max-width: 639px) { .menu__groups { grid-template-columns: minmax(0, 1fr); } }
 </style>
 </head>
 <body>
@@ -116,6 +131,37 @@
         </ul>
       </div>
       <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1"><img src="assets/photos-mk/visit-room.webp" alt="A dining room with white tablecloths, wine glasses and walnut shelving" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <section class="section ground-surface" id="menu" style="--hm: 2" aria-labelledby="menu-h">
+    <div class="wrap">
+      <div class="section-head--row menu__head">
+        <h2 id="menu-h">Menu and prices</h2>
+        <p>Prices in FCFA, each plate with one side. <a class="link" href="#order">See how to order</a></p>
+      </div>
+      <div class="grid menu__grid">
+        <div class="menu__left span-6">
+          <div class="menu__groups">
+            <div class="menu__group"><p class="t-label">From the pot</p>
+              <ul class="rows">
+            <li><span class="rows__name">Ndolé with ripe plantain<small>Bitterleaf, groundnut, prawns</small></span><span class="rows__value" data-assumed>4,500</span></li>
+            <li><span class="rows__name">Eru and water fufu<small>Waterleaf, palm oil, kanda</small></span><span class="rows__value" data-assumed>3,500</span></li>
+            <li><span class="rows__name">Egusi and pounded yam<small>Melon seed, spinach, beef</small></span><span class="rows__value" data-assumed>4,000</span></li>
+            <li><span class="rows__name">Achu and yellow soup<small>Cocoyam, limestone, tripe</small></span><span class="rows__value" data-assumed>5,000</span></li>
+              </ul></div>
+            <div class="menu__group"><p class="t-label">From the grill</p>
+              <ul class="rows">
+            <li><span class="rows__name">Soya with suya pepper<small>Beef skewers, onion, yaji</small></span><span class="rows__value" data-assumed>2,500</span></li>
+            <li><span class="rows__name">Grilled fish and miondo<small>Whole tilapia, pepper sauce</small></span><span class="rows__value" data-assumed>6,000</span></li>
+            <li><span class="rows__name">Poulet DG<small>Chicken, plantain, carrot</small></span><span class="rows__value" data-assumed>6,500</span></li>
+            <li><span class="rows__name">Plantain and safou<small>Roasted on the charcoal</small></span><span class="rows__value" data-assumed>1,500</span></li>
+              </ul></div>
+          </div>
+          <a class="menu__small" href="#order"><figure class="pl-photo"><img src="assets/photos-mk/menu-bowls.webp" alt="Three bowls of soup beside a plate of fried fish and boiled plantain on marble" loading="lazy"></figure></a>
+        </div>
+        <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/photos-mk/menu-stew.webp" alt="A clay bowl of red beef stew beside a knife and fork on grey linen" width="1200" height="1500" loading="lazy"></figure>
+      </div>
     </div>
   </section>
 </main>
