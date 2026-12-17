@@ -112,6 +112,30 @@
    "stopHookActive": true,
    "decision": "allow",
    "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-17T18:45:46.518Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 9,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "9 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:45:49.563Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 9,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
   }
  ],
  "max": 3,
@@ -126,17 +150,17 @@
   "start": "2026-12-17T18:23:04.409Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "305c921d2e9c372b:da39a3ee",
+ "roundKey": "91a244d30d6fb96e:da39a3ee",
  "roundFree": true,
  "idleFree": true,
- "blockKey": "305c921d2e9c372b:da39a3ee",
- "fp": "305c921d2e9c372b",
+ "blockKey": "91a244d30d6fb96e:da39a3ee",
+ "fp": "91a244d30d6fb96e",
  "page": "index.html",
  "found": {
   "fails": [
    {
     "check": "cta",
-    "where": "section#kitchen \"Our kitchen\"",
+    "where": "section#order \"Three ways to order\"",
     "msg": "the last section before the footer ends with no button",
     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
@@ -148,61 +172,13 @@
      "cta"
     ],
     "wheres": [
-     "section#kitchen \"Our kitchen\""
-    ]
-   },
-   {
-    "check": "links",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\"",
-    "msg": "\"Order\" goes to #order, which is not on this page",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "links"
-    ],
-    "wheres": [
-     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\""
-    ]
-   },
-   {
-    "check": "links",
-    "where": "div.wrap > div.section-head--row.menu__head > p > a.link \"See how to order\"",
-    "msg": "\"See how to order\" goes to #order, which is not on this page",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "links"
-    ],
-    "wheres": [
-     "div.wrap > div.section-head--row.menu__head > p > a.link \"See how to order\""
-    ]
-   },
-   {
-    "check": "links",
-    "where": "div.wrap > div.grid.menu__grid > div.menu__left.span-6 > a.menu__small",
-    "msg": "\"#order\" goes to #order, which is not on this page",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "links"
-    ],
-    "wheres": [
-     "div.wrap > div.grid.menu__grid > div.menu__left.span-6 > a.menu__small"
+     "section#order \"Three ways to order\""
     ]
    },
    {
     "check": "phone-number",
     "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
-    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 8 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
     "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
     "widths": [
      1440
@@ -294,6 +270,38 @@
     "wheres": [
      "#kitchen p \"Ndolé simmers with groundnut pas\""
     ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#order p \"Every order goes through WhatsAp\"",
+    "msg": "starts at x 763.9; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#order p \"Every order goes through WhatsAp\""
+    ]
+   },
+   {
+    "check": "screen-height",
+    "where": "#order section.section \"Three ways to order Every order \"",
+    "msg": "1848px, 2.19 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+    "widths": [
+     390
+    ],
+    "from": "layout",
+    "ids": [
+     "screen-height"
+    ],
+    "wheres": [
+     "#order section.section \"Three ways to order Every order \""
+    ]
    }
   ],
   "warns": [
@@ -309,23 +317,22 @@
     "from": "consistency"
    },
    {
-    "check": "copy-actions",
-    "where": "(the page)",
-    "msg": "the main action \"Order on WhatsApp\" does not read word for word the same in the closing section",
-    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "check": "copy-headings",
+    "where": "div.grid.orders > article.order.span-4:nth-of-type(3) > div.order__body > h3.t-card \"Keeps a table for you\"",
+    "msg": "\"Keeps a table for you\" names no product, part, place or section (the one brand line a page may have)",
+    "fix": "name the thing in every heading: the product, a part, the place or a section noun",
     "widths": [
      1440
     ],
     "from": "consistency"
    },
    {
-    "check": "section-gaps",
-    "where": "section#menu / section#kitchen",
-    "msg": "217px between these sections, -27% against the median 299px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "copy-actions",
+    "where": "(the page)",
+    "msg": "the main action \"Order on WhatsApp\" does not read word for word the same in the closing section",
+    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
     "widths": [
-     1440,
-     390
+     1440
     ],
     "from": "consistency"
    },
@@ -351,8 +358,8 @@
    },
    {
     "check": "photo-set",
-    "where": "div.grid.trio > a.trio__item.span-3 > figure.pl-photo > img \"kitchen-room.webp\"",
-    "msg": "6 photographs in more than one look: saturation from 0.16 to 0.65; the odd one out is kitchen-room.webp",
+    "where": "article.order.span-4:nth-of-type(1) > a.order__photo > figure.pl-photo > img \"order-delivery.webp\"",
+    "msg": "7 photographs in more than one look: lightness from 0.24 to 0.65; saturation from 0.16 to 0.65; the odd one out is order-delivery.webp",
     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
     "widths": [
      1440,
@@ -423,7 +430,7 @@
    {
     "check": "assumed",
     "where": "div.visit.visit--card > div.visit__cols:nth-of-type(2) > div.visit__col:nth-of-type(2) > dl.hours \"Tue to Thu 11:00 to 22:00 Fri and Sat 11\"",
-    "msg": "10 facts marked as assumed, for the report: \"Tue to Thu 11:00 to 22:00 Fri and Sat 11:00 to 23:30 Sun 12:\", \"1,000 FCFA\", \"4,500\", \"3,500\", \"4,000\", \"5,000\", \"2,500\", \"6,000\", \"6,500\", \"1,500\"",
+    "msg": "11 facts marked as assumed, for the report: \"Tue to Thu 11:00 to 22:00 Fri and Sat 11:00 to 23:30 Sun 12:\", \"1,000 FCFA\", \"4,500\", \"3,500\", \"4,000\", \"5,000\", \"2,500\", \"6,000\", \"6,500\", \"1,500\" and more",
     "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
     "widths": [
      1440
@@ -443,7 +450,17 @@
    {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--place / section#visit",
-    "msg": "119px between these sections, -43% against the median 207px",
+    "msg": "119px between these sections, -46% against the median 219px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#menu / section#kitchen",
+    "msg": "330px between these sections, +51% against the median 219px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -478,27 +495,18 @@
     "from": "copy",
     "where": "copy x1: \"4,500 / 3,500 / 4,000...\"",
     "exact": false
-   },
-   {
-    "check": "copy-footer-signoff",
-    "msg": "a sign-off line in the footer",
-    "fix": "the footer holds facts: the brand, the year, Privacy, Terms, the credits line (references/copy-tells.md)",
-    "widths": [],
-    "from": "copy",
-    "where": "copy x1: \"Roasted on the charcoal\"",
-    "exact": false
    }
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 75,
+   "consistency": 84,
    "layout": 3
   }
  },
  "open": [
   {
    "check": "cta",
-   "where": "section#kitchen \"Our kitchen\"",
+   "where": "section#order \"Three ways to order\"",
    "msg": "the last section before the footer ends with no button",
    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
    "widths": [
@@ -510,61 +518,13 @@
     "cta"
    ],
    "wheres": [
-    "section#kitchen \"Our kitchen\""
-   ]
-  },
-  {
-   "check": "links",
-   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\"",
-   "msg": "\"Order\" goes to #order, which is not on this page",
-   "fix": "point every link at a real section, page or file",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "links"
-   ],
-   "wheres": [
-    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\""
-   ]
-  },
-  {
-   "check": "links",
-   "where": "div.wrap > div.section-head--row.menu__head > p > a.link \"See how to order\"",
-   "msg": "\"See how to order\" goes to #order, which is not on this page",
-   "fix": "point every link at a real section, page or file",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "links"
-   ],
-   "wheres": [
-    "div.wrap > div.section-head--row.menu__head > p > a.link \"See how to order\""
-   ]
-  },
-  {
-   "check": "links",
-   "where": "div.wrap > div.grid.menu__grid > div.menu__left.span-6 > a.menu__small",
-   "msg": "\"#order\" goes to #order, which is not on this page",
-   "fix": "point every link at a real section, page or file",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "links"
-   ],
-   "wheres": [
-    "div.wrap > div.grid.menu__grid > div.menu__left.span-6 > a.menu__small"
+    "section#order \"Three ways to order\""
    ]
   },
   {
    "check": "phone-number",
    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
-   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 8 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
    "widths": [
     1440
@@ -656,10 +616,42 @@
    "wheres": [
     "#kitchen p \"Ndolé simmers with groundnut pas\""
    ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#order p \"Every order goes through WhatsAp\"",
+   "msg": "starts at x 763.9; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#order p \"Every order goes through WhatsAp\""
+   ]
+  },
+  {
+   "check": "screen-height",
+   "where": "#order section.section \"Three ways to order Every order \"",
+   "msg": "1848px, 2.19 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
+   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
+   "widths": [
+    390
+   ],
+   "from": "layout",
+   "ids": [
+    "screen-height"
+   ],
+   "wheres": [
+    "#order section.section \"Three ways to order Every order \""
+   ]
   }
  ],
  "waived": [],
  "warnCount": 19,
- "at": "2026-12-17T18:42:07.945Z",
+ "at": "2026-12-17T18:45:49.563Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }

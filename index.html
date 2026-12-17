@@ -75,6 +75,8 @@
   .order__body { border-top: 1px solid var(--line); margin-top: var(--s-5); padding-top: var(--s-5); display: grid; gap: var(--s-3); justify-items: start; }
   .order__body > * { margin: 0; }
   .order__body p:not(.t-label) { font-size: 16px; line-height: 26px; }
+  /* the name set large wraps to two lines on a phone instead of running past the edge */
+  @media (max-width: 639px) { .close__word { white-space: normal; overflow-wrap: normal; } .closing__cta .t-lead { overflow-wrap: break-word; } }
 </style>
 </head>
 <body>
@@ -230,6 +232,34 @@
     </div>
   </section>
 </main>
+
+<footer class="footer closing footer--visit" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Order dinner from Molyko</h2><p class="t-lead">Delivery across Buea from 11:00, Tuesday to Sunday.</p></div>
+        <a class="btn btn--primary" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Order on WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">Molyko Kitchen</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <address class="footer__address">Molyko, Buea</address>
+          <p><a class="link" href="https://www.openstreetmap.org/search?query=Molyko%20Buea">See the area</a></p>
+        </div>
+        <div class="span-6 start-7 stack-4">
+          <h3>Opening hours</h3>
+          <dl class="hours" data-tz="Africa/Douala" data-assumed><dt data-days="tue-thu">Tue to Thu</dt><dd>11:00 to 22:00</dd><dt data-days="fri,sat">Fri and Sat</dt><dd>11:00 to 23:30</dd><dt data-days="sun">Sun</dt><dd>12:00 to 21:00</dd><dt data-days="mon">Mon</dt><dd>Closed</dd></dl>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Molyko Kitchen, a concept site by materazii Micheal</span>
+        <a class="credits" href="credits.html">Photographs via Unsplash</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
 <nav class="actionbar" aria-label="Quick actions">
   <a class="btn btn--primary" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Order on WhatsApp</a>
