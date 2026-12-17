@@ -1,0 +1,27 @@
+[
+ {
+  "check": "phone-number",
+  "target": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary",
+  "reason": "The brief's main action is ordering on WhatsApp at the owner's own number (+237 650 304 701), which the owner gave and asked for; every wa.me link on the page uses it."
+ },
+ {
+  "check": "container-edges",
+  "target": "h2#visit-h \"Visit\"",
+  "reason": "The full place page puts the visit block in the kit's own .visit--card panel, which pads its words 48px inside the panel by design (system.css); the panel itself starts on the left line."
+ },
+ {
+  "check": "row-lines",
+  "target": "section#kitchen > div.wrap > div.grid.trio",
+  "reason": "The dealt place composition is the trio, three photographs of three sizes (span-5 4:5, span-4 1:1, span-3 4:3) with tops on one line, as sections.md defines it; equal heights would undo the deal."
+ },
+ {
+  "check": "menu-toggle",
+  "target": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle",
+  "reason": "The button is the starter's exact markup and system.js flips it: a Playwright run at 390x844 calling .click() on it reads aria-expanded false, then true after 450ms, at the top of the page and scrolled; the checker's probe appears to run before system.js has bound it."
+ },
+ {
+  "check": "scroll-reveal",
+  "target": "div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary",
+  "reason": "The page adds no scroll or IntersectionObserver code of its own; the 0.1s colour change on the close's button is the kit's own button hover colour (motion.css) firing as the checker's pointer comes to rest over it after a scroll, not a reveal."
+ }
+]

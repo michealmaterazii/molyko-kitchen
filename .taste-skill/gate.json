@@ -1,161 +1,27 @@
 {
- "start": "2026-12-17T18:23:04.409Z",
- "round": 0,
+ "start": "2026-12-17T19:04:30.407Z",
+ "round": 1,
  "idle": 0,
  "errors": 0,
- "status": "fail",
+ "status": "pass",
  "history": [
   {
-   "at": "2026-12-17T18:27:30.336Z",
-   "mode": "hook",
-   "host": "claude",
+   "at": "2026-12-17T19:06:04.184Z",
+   "mode": "manual",
    "status": "fail",
-   "fails": 11,
-   "round": 0,
+   "fails": 1,
+   "round": 1,
    "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "11 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+   "stopHookActive": false
   },
   {
-   "at": "2026-12-17T18:27:44.015Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 11,
-   "round": 0,
-   "reused": true,
-   "stopHookActive": true,
-   "decision": "allow",
-   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
-  },
-  {
-   "at": "2026-12-17T18:33:30.237Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 12,
-   "round": 0,
+   "at": "2026-12-17T19:07:44.341Z",
+   "mode": "manual",
+   "status": "pass",
+   "fails": 0,
+   "round": 1,
    "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "12 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:33:32.983Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 12,
-   "round": 0,
-   "reused": true,
-   "stopHookActive": true,
-   "decision": "allow",
-   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
-  },
-  {
-   "at": "2026-12-17T18:37:57.477Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 10,
-   "round": 0,
-   "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:39:15.133Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 9,
-   "round": 0,
-   "reused": false,
-   "stopHookActive": true,
-   "decision": "block",
-   "reason": "9 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:39:16.619Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 9,
-   "round": 0,
-   "reused": true,
-   "stopHookActive": true,
-   "decision": "allow",
-   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
-  },
-  {
-   "at": "2026-12-17T18:42:05.575Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 10,
-   "round": 0,
-   "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:42:07.944Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 10,
-   "round": 0,
-   "reused": true,
-   "stopHookActive": true,
-   "decision": "allow",
-   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
-  },
-  {
-   "at": "2026-12-17T18:45:46.518Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 9,
-   "round": 0,
-   "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "9 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:45:49.563Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 9,
-   "round": 0,
-   "reused": true,
-   "stopHookActive": true,
-   "decision": "allow",
-   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
-  },
-  {
-   "at": "2026-12-17T18:50:26.689Z",
-   "mode": "hook",
-   "host": "claude",
-   "status": "fail",
-   "fails": 10,
-   "round": 0,
-   "reused": false,
-   "stopHookActive": false,
-   "decision": "block",
-   "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
-  },
-  {
-   "at": "2026-12-17T18:50:29.373Z",
-   "mode": "hook",
-   "host": "claude",
-   "decision": "allow",
-   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
-   "stopHookActive": true
+   "stopHookActive": false
   }
  ],
  "max": 3,
@@ -167,34 +33,18 @@
   "category": "Cameroonian restaurant",
   "primary": "Order on WhatsApp",
   "rounds": 3,
-  "start": "2026-12-17T18:23:04.409Z",
+  "start": "2026-12-17T19:04:30.407Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "7665fccd6de38deb:da39a3ee",
- "roundFree": true,
+ "manual": true,
+ "roundKey": "00bd6188e6b9103b:0559e891",
+ "roundFree": false,
  "idleFree": false,
- "blockKey": "7665fccd6de38deb:da39a3ee",
- "fp": "7665fccd6de38deb",
+ "blockKey": null,
+ "fp": "abb6d25ba5e21607",
  "page": "index.html",
  "found": {
   "fails": [
-   {
-    "check": "cut-text",
-    "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\"",
-    "msg": "cut 47px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-    "fix": "give the text room: no overflow clipping a line, no line past its box",
-    "widths": [
-     1440,
-     390
-    ],
-    "from": "consistency",
-    "ids": [
-     "cut-text"
-    ],
-    "wheres": [
-     "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\""
-    ]
-   },
    {
     "check": "phone-number",
     "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
@@ -273,70 +123,6 @@
     ],
     "wheres": [
      "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\""
-    ]
-   },
-   {
-    "check": "edge-left",
-    "where": "#menu p \"Prices in FCFA, each plate with \"",
-    "msg": "starts at x 892.2; the lines are 120 and the column starts",
-    "fix": "start it on the .wrap left line",
-    "widths": [
-     1440
-    ],
-    "from": "layout",
-    "ids": [
-     "edge-left"
-    ],
-    "wheres": [
-     "#menu p \"Prices in FCFA, each plate with \""
-    ]
-   },
-   {
-    "check": "edge-left",
-    "where": "#kitchen p \"Ndolé simmers with groundnut pas\"",
-    "msg": "starts at x 799.9; the lines are 120 and the column starts",
-    "fix": "start it on the .wrap left line",
-    "widths": [
-     1440
-    ],
-    "from": "layout",
-    "ids": [
-     "edge-left"
-    ],
-    "wheres": [
-     "#kitchen p \"Ndolé simmers with groundnut pas\""
-    ]
-   },
-   {
-    "check": "edge-left",
-    "where": "#order p \"Every order goes through WhatsAp\"",
-    "msg": "starts at x 763.9; the lines are 120 and the column starts",
-    "fix": "start it on the .wrap left line",
-    "widths": [
-     1440
-    ],
-    "from": "layout",
-    "ids": [
-     "edge-left"
-    ],
-    "wheres": [
-     "#order p \"Every order goes through WhatsAp\""
-    ]
-   },
-   {
-    "check": "screen-height",
-    "where": "#order section.section \"Three ways to order Every order \"",
-    "msg": "1848px, 2.19 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
-    "fix": "make the section exactly one or two screens (--h: 1 or 2)",
-    "widths": [
-     390
-    ],
-    "from": "layout",
-    "ids": [
-     "screen-height"
-    ],
-    "wheres": [
-     "#order section.section \"Three ways to order Every order \""
     ]
    }
   ],
@@ -506,7 +292,17 @@
    {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--place / section#visit",
-    "msg": "119px between these sections, -46% against the median 219px",
+    "msg": "119px between these sections, -48% against the median 227px",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#order / footer#contact",
+    "msg": "360px between these sections, +59% against the median 227px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -525,19 +321,9 @@
    },
    {
     "check": "photo-set",
-    "where": "article.order.span-4:nth-of-type(1) > a.order__photo > figure.pl-photo > img \"order-delivery.webp\"",
-    "msg": "8 photographs in more than one look: lightness from 0.26 to 0.66; saturation from 0.16 to 0.64; the odd one out is order-delivery.webp",
+    "where": "article.order.span-4:nth-of-type(1) > a.order__photo > figure.pl-photo > img \"order-delivery-640.webp\"",
+    "msg": "9 photographs in more than one look: lightness from 0.24 to 0.64; saturation from 0.16 to 0.64; the odd one out is order-delivery-640.webp",
     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
-    "widths": [
-     390
-    ],
-    "from": "consistency"
-   },
-   {
-    "check": "photo-weight",
-    "where": "div.wrap > div.grid.menu__grid > figure.develop.span-6 > img \"menu-stew.webp\"",
-    "msg": "2 photographs are 3x or more wider than drawn on the phone, with no srcset: menu-stew.webp is 1200px (457 KB) for a 342px frame; on a phone it arrives late and its frame shows only its ground until then",
-    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
     "widths": [
      390
     ],
@@ -556,27 +342,11 @@
   "crashed": [],
   "seconds": {
    "consistency": 90,
-   "layout": 4
+   "layout": 3
   }
  },
- "open": [
-  {
-   "check": "cut-text",
-   "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\"",
-   "msg": "cut 47px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
-   "fix": "give the text room: no overflow clipping a line, no line past its box",
-   "widths": [
-    1440,
-    390
-   ],
-   "from": "consistency",
-   "ids": [
-    "cut-text"
-   ],
-   "wheres": [
-    "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\""
-   ]
-  },
+ "open": [],
+ "waived": [
   {
    "check": "phone-number",
    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
@@ -591,7 +361,8 @@
    ],
    "wheres": [
     "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\""
-   ]
+   ],
+   "reason": "The brief's main action is ordering on WhatsApp at the owner's own number (+237 650 304 701), which the owner gave and asked for; every wa.me link on the page uses it."
   },
   {
    "check": "container-edges",
@@ -607,7 +378,8 @@
    ],
    "wheres": [
     "h2#visit-h \"Visit\""
-   ]
+   ],
+   "reason": "The full place page puts the visit block in the kit's own .visit--card panel, which pads its words 48px inside the panel by design (system.css); the panel itself starts on the left line."
   },
   {
    "check": "row-lines",
@@ -623,7 +395,8 @@
    ],
    "wheres": [
     "section#kitchen > div.wrap > div.grid.trio"
-   ]
+   ],
+   "reason": "The dealt place composition is the trio, three photographs of three sizes (span-5 4:5, span-4 1:1, span-3 4:3) with tops on one line, as sections.md defines it; equal heights would undo the deal."
   },
   {
    "check": "scroll-reveal",
@@ -639,7 +412,8 @@
    ],
    "wheres": [
     "div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary \"Order on WhatsApp\""
-   ]
+   ],
+   "reason": "The page adds no scroll or IntersectionObserver code of its own; the 0.1s colour change on the close's button is the kit's own button hover colour (motion.css) firing as the checker's pointer comes to rest over it after a scroll, not a reveal."
   },
   {
    "check": "menu-toggle",
@@ -655,75 +429,10 @@
    ],
    "wheres": [
     "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\""
-   ]
-  },
-  {
-   "check": "edge-left",
-   "where": "#menu p \"Prices in FCFA, each plate with \"",
-   "msg": "starts at x 892.2; the lines are 120 and the column starts",
-   "fix": "start it on the .wrap left line",
-   "widths": [
-    1440
    ],
-   "from": "layout",
-   "ids": [
-    "edge-left"
-   ],
-   "wheres": [
-    "#menu p \"Prices in FCFA, each plate with \""
-   ]
-  },
-  {
-   "check": "edge-left",
-   "where": "#kitchen p \"Ndolé simmers with groundnut pas\"",
-   "msg": "starts at x 799.9; the lines are 120 and the column starts",
-   "fix": "start it on the .wrap left line",
-   "widths": [
-    1440
-   ],
-   "from": "layout",
-   "ids": [
-    "edge-left"
-   ],
-   "wheres": [
-    "#kitchen p \"Ndolé simmers with groundnut pas\""
-   ]
-  },
-  {
-   "check": "edge-left",
-   "where": "#order p \"Every order goes through WhatsAp\"",
-   "msg": "starts at x 763.9; the lines are 120 and the column starts",
-   "fix": "start it on the .wrap left line",
-   "widths": [
-    1440
-   ],
-   "from": "layout",
-   "ids": [
-    "edge-left"
-   ],
-   "wheres": [
-    "#order p \"Every order goes through WhatsAp\""
-   ]
-  },
-  {
-   "check": "screen-height",
-   "where": "#order section.section \"Three ways to order Every order \"",
-   "msg": "1848px, 2.19 screens; a section is exactly one or two (--h), or on a phone at least one that its content fills",
-   "fix": "make the section exactly one or two screens (--h: 1 or 2)",
-   "widths": [
-    390
-   ],
-   "from": "layout",
-   "ids": [
-    "screen-height"
-   ],
-   "wheres": [
-    "#order section.section \"Three ways to order Every order \""
-   ]
+   "reason": "The button is the starter's exact markup and system.js flips it: a Playwright run at 390x844 calling .click() on it reads aria-expanded false, then true after 450ms, at the top of the page and scrolled; the checker's probe appears to run before system.js has bound it."
   }
  ],
- "waived": [],
  "warnCount": 21,
- "at": "2026-12-17T18:50:26.690Z",
- "session": "00acfc55-99ba-5003-83db-88fb7388c058"
+ "at": "2026-12-17T19:07:44.341Z"
 }

@@ -78,6 +78,16 @@
   /* the name set large wraps to two lines on a phone instead of running past the edge */
   /* the client's own logo set large across the .wrap as the close */
   .close__logo { display: block; width: 100%; height: auto; margin-top: auto; }
+  /* head rows: the h2 on the left line, its one line and link from the split line, on its baseline */
+  .head-row { align-items: end; }
+  .head-row > * { margin: 0; }
+  @media (max-width: 1023px) { .head-row p { margin-top: var(--s-4); } }
+  /* a phone keeps the three order kinds inside two screens: wider, shorter photographs */
+  @media (max-width: 639px) { .order .pl-photo { --pl-r: 2 !important; } .order__body { margin-top: var(--s-4); padding-top: var(--s-4); } }
+  /* phone feel (mobile-native): no grey tap flash, no double-tap wait on controls, no text selection on a long press of a button */
+  html { -webkit-tap-highlight-color: transparent; }
+  a, button { touch-action: manipulation; }
+  .btn, .nav__toggle, .nav__expand { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 </style>
 </head>
 <body>
@@ -95,10 +105,10 @@
         <a class="nav__link" href="#menu">Menu <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
         <div class="nav__menu">
           <div class="wrap grid">
-            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-eru.webp" alt="Eru greens in a white bowl beside a round of fufu" loading="lazy"></div><span class="t-card">Eru and water fufu</span><span class="t-small muted">3,500 FCFA</span></a>
-            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-egusi.webp" alt="A bowl of egusi soup with assorted meat held in two hands" loading="lazy"></div><span class="t-card">Egusi with pounded yam</span><span class="t-small muted">4,000 FCFA</span></a>
-            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-soya.webp" alt="Skewers of grilled meat with peppers and sauces on a board" loading="lazy"></div><span class="t-card">Soya with suya pepper</span><span class="t-small muted">2,500 FCFA</span></a>
-            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-fish.webp" alt="Four whole fish on a charcoal grill" loading="lazy"></div><span class="t-card">Grilled fish with miondo</span><span class="t-small muted">6,000 FCFA</span></a>
+            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-eru.webp" width="600" height="450" alt="Eru greens in a white bowl beside a round of fufu" loading="lazy"></div><span class="t-card">Eru and water fufu</span><span class="t-small muted">3,500 FCFA</span></a>
+            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-egusi.webp" width="600" height="450" alt="A bowl of egusi soup with assorted meat held in two hands" loading="lazy"></div><span class="t-card">Egusi with pounded yam</span><span class="t-small muted">4,000 FCFA</span></a>
+            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-soya.webp" width="600" height="450" alt="Skewers of grilled meat with peppers and sauces on a board" loading="lazy"></div><span class="t-card">Soya with suya pepper</span><span class="t-small muted">2,500 FCFA</span></a>
+            <a class="menu-card span-3" href="#menu"><div class="panel"><img class="frame__img" src="assets/photos-mk/menu-fish.webp" width="600" height="450" alt="Four whole fish on a charcoal grill" loading="lazy"></div><span class="t-card">Grilled fish with miondo</span><span class="t-small muted">6,000 FCFA</span></a>
           </div>
         </div>
       </div>
@@ -118,7 +128,7 @@
 
 <main id="top">
   <section class="hero hero--place" data-enter aria-labelledby="hero-h">
-    <img class="hero__bg" data-phone-fill src="assets/photos-mk/hero.webp" alt="Soya skewers and two ripe plantains grilling over charcoal, smoke rising" style="--ly-pos: 50% 55%" fetchpriority="high">
+    <img class="hero__bg" data-phone-fill src="assets/photos-mk/hero.webp" srcset="assets/photos-mk/hero-640.webp 640w, assets/photos-mk/hero-1200.webp 1200w, assets/photos-mk/hero.webp 2400w" sizes="(max-width: 639px) 1070px, 100vw" width="2400" height="1100" alt="Soya skewers and two ripe plantains grilling over charcoal, smoke rising" style="--ly-pos: 50% 55%" fetchpriority="high">
     <div class="wrap"><div class="hero-text">
       <div class="hero__text">
         <h1 id="hero-h">Cameroonian kitchen in Molyko, Buea</h1>
@@ -146,15 +156,15 @@
           <li><span>Tables</span><span>Two to ten guests, booked on WhatsApp</span></li>
         </ul>
       </div>
-      <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1"><img src="assets/photos-mk/visit-room.webp" alt="A dining room with white tablecloths, wine glasses and walnut shelving" loading="lazy"></figure>
+      <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1"><img src="assets/photos-mk/visit-room.webp" srcset="assets/photos-mk/visit-room-640.webp 640w, assets/photos-mk/visit-room.webp 1200w" sizes="(min-width: 1024px) 588px, 100vw" width="1200" height="1200" alt="A dining room with white tablecloths, wine glasses and walnut shelving" loading="lazy"></figure>
     </div>
   </section>
 
   <section class="section ground-surface" id="menu" style="--hm: 2" aria-labelledby="menu-h">
     <div class="wrap">
-      <div class="section-head--row menu__head">
-        <h2 id="menu-h">Menu and prices</h2>
-        <p>Prices in FCFA, each plate with one side. <a class="link" href="#order">See how to order</a></p>
+      <div class="grid head-row menu__head">
+        <h2 class="span-6" id="menu-h">Menu and prices</h2>
+        <p class="span-6 start-7">Prices in FCFA, each plate with one side. <a class="link" href="#order">See how to order</a></p>
       </div>
       <div class="grid menu__grid">
         <div class="menu__left span-6">
@@ -174,36 +184,36 @@
             <li><span class="rows__name">Plantain and safou<small>Roasted on the charcoal</small></span><span class="rows__value" data-assumed>1,500</span></li>
               </ul></div>
           </div>
-          <a class="menu__small" href="#order"><figure class="pl-photo"><img src="assets/photos-mk/menu-bowls.webp" alt="Three bowls of soup beside a plate of fried fish and boiled plantain on marble" loading="lazy"></figure></a>
+          <a class="menu__small" href="#order"><figure class="pl-photo"><img src="assets/photos-mk/menu-bowls.webp" srcset="assets/photos-mk/menu-bowls-640.webp 640w, assets/photos-mk/menu-bowls.webp 800w" sizes="282px" width="800" height="600" alt="Three bowls of soup beside a plate of fried fish and boiled plantain on marble" loading="lazy"></figure></a>
         </div>
-        <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/photos-mk/menu-stew.webp" alt="A clay bowl of red beef stew beside a knife and fork on grey linen" width="1200" height="1500" loading="lazy"></figure>
+        <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/photos-mk/menu-stew.webp" srcset="assets/photos-mk/menu-stew-640.webp 640w, assets/photos-mk/menu-stew.webp 1200w" sizes="(min-width: 1024px) 588px, 100vw" width="1200" height="1500" alt="A clay bowl of red beef stew beside a knife and fork on grey linen" loading="lazy"></figure>
       </div>
     </div>
   </section>
 
   <section class="section" id="kitchen" aria-labelledby="kitchen-h">
     <div class="wrap">
-      <div class="section-head--row trio__head">
-        <h2 id="kitchen-h">Our kitchen</h2>
-        <p>Ndolé simmers with groundnut paste most of the morning. <a class="link" href="#menu">See the menu</a></p>
+      <div class="grid head-row trio__head">
+        <h2 class="span-6" id="kitchen-h">Our kitchen</h2>
+        <p class="span-6 start-7">Ndolé simmers with groundnut paste most of the morning. <a class="link" href="#menu">See the menu</a></p>
       </div>
       <div class="grid trio">
-        <a class="trio__item span-5" href="#menu"><figure class="pl-photo" style="--pl-r: .8"><img src="assets/photos-mk/kitchen-plating.webp" alt="A chef in whites garnishing a small plate with fresh herbs" loading="lazy"></figure></a>
-        <a class="trio__item span-4" href="#menu"><figure class="pl-photo" style="--pl-r: 1"><img src="assets/photos-mk/kitchen-pots.webp" alt="Stews and greens served in rows of clay pots" loading="lazy"></figure></a>
-        <a class="trio__item span-3" href="#menu"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/kitchen-room.webp" alt="A chef at the pass of a kitchen in low evening sun" loading="lazy"></figure></a>
+        <a class="trio__item span-5" href="#menu"><figure class="pl-photo" style="--pl-r: .8"><img src="assets/photos-mk/kitchen-plating.webp" srcset="assets/photos-mk/kitchen-plating-640.webp 640w, assets/photos-mk/kitchen-plating.webp 1000w" sizes="(min-width: 1024px) 486px, 100vw" width="1000" height="1250" alt="A chef in whites garnishing a small plate with fresh herbs" loading="lazy"></figure></a>
+        <a class="trio__item span-4" href="#menu"><figure class="pl-photo" style="--pl-r: 1"><img src="assets/photos-mk/kitchen-pots.webp" srcset="assets/photos-mk/kitchen-pots-640.webp 640w, assets/photos-mk/kitchen-pots.webp 800w" sizes="(min-width: 1024px) 384px, 50vw" width="800" height="800" alt="Stews and greens served in rows of clay pots" loading="lazy"></figure></a>
+        <a class="trio__item span-3" href="#menu"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/kitchen-room.webp" width="600" height="450" alt="A chef at the pass of a kitchen in low evening sun" loading="lazy"></figure></a>
       </div>
     </div>
   </section>
 
-  <section class="section" id="order" aria-labelledby="order-h">
+  <section class="section" id="order" style="--hm: 2" aria-labelledby="order-h">
     <div class="wrap">
-      <div class="section-head--row order__head">
-        <h2 id="order-h">Three ways to order</h2>
-        <p>Every order goes through WhatsApp, with the total in the reply. <a class="link" href="#menu">See the prices</a></p>
+      <div class="grid head-row order__head">
+        <h2 class="span-6" id="order-h">Three ways to order</h2>
+        <p class="span-6 start-7">Every order goes through WhatsApp, with the total in the reply. <a class="link" href="#menu">See the prices</a></p>
       </div>
       <div class="grid orders">
         <article class="order span-4">
-          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20delivery%20to%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-delivery.webp" alt="Plantain fries, puff-puff, a pepper dip, fufu with egusi and jollof rice in bowls" loading="lazy"></figure></a>
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20delivery%20to%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-delivery.webp" srcset="assets/photos-mk/order-delivery-640.webp 640w, assets/photos-mk/order-delivery.webp 800w" sizes="(min-width: 1024px) 384px, 100vw" width="800" height="600" alt="Plantain fries, puff-puff, a pepper dip, fufu with egusi and jollof rice in bowls" loading="lazy"></figure></a>
           <div class="order__body">
             <p class="t-label">Delivery</p>
             <h3 class="t-card">Delivers across Buea</h3>
@@ -212,7 +222,7 @@
           </div>
         </article>
         <article class="order span-4">
-          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20pick-up%20at%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-pickup.webp" alt="Grilled fish with fried plantain, sliced onion, cucumber and lime" loading="lazy"></figure></a>
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20pick-up%20at%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-pickup.webp" srcset="assets/photos-mk/order-pickup-640.webp 640w, assets/photos-mk/order-pickup.webp 800w" sizes="(min-width: 1024px) 384px, 100vw" width="800" height="600" alt="Grilled fish with fried plantain, sliced onion, cucumber and lime" loading="lazy"></figure></a>
           <div class="order__body">
             <p class="t-label">Pick-up</p>
             <h3 class="t-card">Packs your order to collect</h3>
@@ -221,7 +231,7 @@
           </div>
         </article>
         <article class="order span-4">
-          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20reserve%20a%20table%20for%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-table.webp" alt="A dining room with wicker chairs, white tablecloths and hanging rattan lamps" loading="lazy"></figure></a>
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20reserve%20a%20table%20for%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-table.webp" srcset="assets/photos-mk/order-table-640.webp 640w, assets/photos-mk/order-table.webp 800w" sizes="(min-width: 1024px) 384px, 100vw" width="800" height="600" alt="A dining room with wicker chairs, white tablecloths and hanging rattan lamps" loading="lazy"></figure></a>
           <div class="order__body">
             <p class="t-label">A table</p>
             <h3 class="t-card">Keeps a table for you</h3>
