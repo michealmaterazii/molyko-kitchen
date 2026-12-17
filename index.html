@@ -45,6 +45,8 @@
   /* the client's own logo in the split nav's centre */
   .nav__logo .logo { display: block; height: 34px; width: auto; }
   @media (max-width: 639px) { .nav__logo .logo { height: 28px; } }
+  /* the visit panel stands as tall as the room photograph beside it */
+  @media (min-width: 1024px) { #visit .visit--card { align-self: stretch; grid-template-rows: auto auto 1fr; } #visit .visit__rows { align-self: end; } }
 </style>
 </head>
 <body>
@@ -73,7 +75,7 @@
       <div class="nav__item"><a class="nav__link" href="#order">Order</a></div>
       <div class="nav__item"><a class="nav__link" href="#visit">Visit</a></div>
     </nav>
-    <a class="nav__logo" href="#top" aria-label="Molyko Kitchen, to the top"><img class="logo" src="assets/brand/logo.svg" alt="Molyko Kitchen" width="177" height="34"></a>
+    <a class="nav__logo" href="#top" aria-label="Molyko Kitchen, to the top"><img class="logo" src="assets/brand/logo-nav.svg" alt="Molyko Kitchen" width="177" height="34"></a>
     <div class="nav__actions">
       <a class="btn btn--primary" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Order on WhatsApp</a>
     </div>
@@ -93,6 +95,28 @@
         <div class="btn-row"><a class="btn btn--primary" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Order on WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
       </div>
     </div></div>
+  </section>
+
+  <section class="section" id="visit" data-place="visit" aria-labelledby="visit-h">
+    <div class="wrap grid grid--top">
+      <div class="visit visit--card span-6">
+        <div class="visit__head"><h2 id="visit-h">Visit</h2></div>
+        <div class="visit__cols">
+          <div class="visit__col stack-4">
+            <address class="visit__address">Molyko<br>Buea, South-West Region</address>
+            <a class="link" href="https://www.openstreetmap.org/search?query=Molyko%20Buea">See the area</a>
+          </div>
+          <div class="visit__col">
+            <dl class="hours" data-tz="Africa/Douala" data-assumed><dt data-days="tue-thu">Tue to Thu</dt><dd>11:00 to 22:00</dd><dt data-days="fri,sat">Fri and Sat</dt><dd>11:00 to 23:30</dd><dt data-days="sun">Sun</dt><dd>12:00 to 21:00</dd><dt data-days="mon">Mon</dt><dd>Closed</dd></dl>
+          </div>
+        </div>
+        <ul class="visit__rows">
+          <li><span>Delivery</span><span>Across Buea, <span data-assumed>1,000 FCFA</span></span></li>
+          <li><span>Tables</span><span>Two to ten guests, booked on WhatsApp</span></li>
+        </ul>
+      </div>
+      <figure class="pl-photo pl-photo--end span-6 start-7" style="--pl-r: 1"><img src="assets/photos-mk/visit-room.webp" alt="A dining room with white tablecloths, wine glasses and walnut shelving" loading="lazy"></figure>
+    </div>
   </section>
 </main>
 

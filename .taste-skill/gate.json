@@ -16,6 +16,18 @@
    "stopHookActive": false,
    "decision": "block",
    "reason": "11 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:27:44.015Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 11,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
   }
  ],
  "max": 3,
@@ -32,7 +44,7 @@
  },
  "roundKey": "89f5920704591072:da39a3ee",
  "roundFree": true,
- "idleFree": false,
+ "idleFree": true,
  "blockKey": "89f5920704591072:da39a3ee",
  "fp": "89f5920704591072",
  "page": "index.html",
@@ -443,6 +455,6 @@
  ],
  "waived": [],
  "warnCount": 4,
- "at": "2026-12-17T18:27:30.337Z",
+ "at": "2026-12-17T18:27:44.016Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }
