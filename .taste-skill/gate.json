@@ -1,0 +1,448 @@
+{
+ "start": "2026-12-17T18:23:04.409Z",
+ "round": 0,
+ "idle": 0,
+ "errors": 0,
+ "status": "fail",
+ "history": [
+  {
+   "at": "2026-12-17T18:27:30.336Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 11,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "11 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  }
+ ],
+ "max": 3,
+ "marker": {
+  "page": "index.html",
+  "url": null,
+  "root": null,
+  "kind": "place",
+  "category": "Cameroonian restaurant",
+  "primary": "Order on WhatsApp",
+  "rounds": 3,
+  "start": "2026-12-17T18:23:04.409Z",
+  "by": "gate.mjs --start"
+ },
+ "roundKey": "89f5920704591072:da39a3ee",
+ "roundFree": true,
+ "idleFree": false,
+ "blockKey": "89f5920704591072:da39a3ee",
+ "fp": "89f5920704591072",
+ "page": "index.html",
+ "found": {
+  "fails": [
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\"",
+    "msg": "\"Menu\" goes to #menu, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\"",
+    "msg": "\"Eru and water fufu3,500 FCFA\" goes to #menu, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(2) \"Egusi with pounded yam4,000 FCFA\"",
+    "msg": "\"Egusi with pounded yam4,000 FCFA\" goes to #menu, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(2) \"Egusi with pounded yam4,000 FCFA\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(3) \"Soya with suya pepper2,500 FCFA\"",
+    "msg": "\"Soya with suya pepper2,500 FCFA\" goes to #menu, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(3) \"Soya with suya pepper2,500 FCFA\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(4) \"Grilled fish with miondo6,000 FCFA\"",
+    "msg": "\"Grilled fish with miondo6,000 FCFA\" goes to #menu, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(4) \"Grilled fish with miondo6,000 FCFA\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\"",
+    "msg": "\"Kitchen\" goes to #kitchen, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\"",
+    "msg": "\"Order\" goes to #order, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\""
+    ]
+   },
+   {
+    "check": "links",
+    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\"",
+    "msg": "\"Visit\" goes to #visit, which is not on this page",
+    "fix": "point every link at a real section, page or file",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "links"
+    ],
+    "wheres": [
+     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\""
+    ]
+   },
+   {
+    "check": "phone-number",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "phone-number"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\""
+    ]
+   },
+   {
+    "check": "moment-none",
+    "where": "(the page)",
+    "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+    "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "moment-none"
+    ],
+    "wheres": [
+     "(the page)"
+    ]
+   },
+   {
+    "check": "menu-toggle",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
+    "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
+    "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "menu-toggle"
+    ],
+    "wheres": [
+     "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\""
+    ]
+   }
+  ],
+  "warns": [
+   {
+    "check": "nav-labels",
+    "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\"",
+    "msg": "4 entries of one menu go to the same place (#menu): \"Eru and water fufu3,500 FCFA\", \"Egusi with pounded yam4,000 FC\", \"Soya with suya pepper2,500 FCF\", \"Grilled fish with miondo6,000 \"",
+    "fix": "give each menu entry its own target (its section, its tab, its page), or show fewer entries",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "action-repeat",
+    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"order on whatsapp\"",
+    "msg": "\"order on whatsapp\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
+    "fix": "show the action once a screen besides the nav's button: the hero's, the close's or the phone bar's, never all at once",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-height",
+    "where": "main#top",
+    "msg": "the page is 1 screens long (900px on a 900px screen): a place page runs 3 to 6 screens (over 7 FAIL) (SR-2)",
+    "fix": "keep a place page at 3 to 6 screens: merge a short block into the section above, or cut a section",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-weight",
+    "where": "main#top > section.hero.hero--place > img.hero__bg \"hero.webp\"",
+    "msg": "a photograph is 3x or more wider than drawn on the phone, with no srcset: hero.webp is 2400px (169 KB) for a 390px frame; on a phone it arrives late and its frame shows only its ground until then",
+    "fix": "give each photograph srcset and sizes (a 800px and a 1600px file), or a smaller file: the frame never shows empty",
+    "widths": [
+     390
+    ],
+    "from": "consistency"
+   }
+  ],
+  "crashed": [],
+  "seconds": {
+   "consistency": 44,
+   "layout": 3
+  }
+ },
+ "open": [
+  {
+   "check": "links",
+   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\"",
+   "msg": "\"Menu\" goes to #menu, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(1) > a.nav__link \"Menu\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\"",
+   "msg": "\"Eru and water fufu3,500 FCFA\" goes to #menu, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(1) \"Eru and water fufu3,500 FCFA\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(2) \"Egusi with pounded yam4,000 FCFA\"",
+   "msg": "\"Egusi with pounded yam4,000 FCFA\" goes to #menu, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(2) \"Egusi with pounded yam4,000 FCFA\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(3) \"Soya with suya pepper2,500 FCFA\"",
+   "msg": "\"Soya with suya pepper2,500 FCFA\" goes to #menu, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(3) \"Soya with suya pepper2,500 FCFA\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(4) \"Grilled fish with miondo6,000 FCFA\"",
+   "msg": "\"Grilled fish with miondo6,000 FCFA\" goes to #menu, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.nav__item:nth-of-type(1) > div.nav__menu > div.wrap.grid > a.menu-card.span-3:nth-of-type(4) \"Grilled fish with miondo6,000 FCFA\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\"",
+   "msg": "\"Kitchen\" goes to #kitchen, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\"",
+   "msg": "\"Order\" goes to #order, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(3) > a.nav__link \"Order\""
+   ]
+  },
+  {
+   "check": "links",
+   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\"",
+   "msg": "\"Visit\" goes to #visit, which is not on this page",
+   "fix": "point every link at a real section, page or file",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "links"
+   ],
+   "wheres": [
+    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(4) > a.nav__link \"Visit\""
+   ]
+  },
+  {
+   "check": "phone-number",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 2 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, nav.actionbar > a.btn.btn--primary)",
+   "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "phone-number"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\""
+   ]
+  },
+  {
+   "check": "moment-none",
+   "where": "(the page)",
+   "msg": "a place page (--type) deals no moment: every kind carries one, two on a long page (moments.md)",
+   "fix": "deal one (moments.mjs pick --page place --photo) and mount it in its own section",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "moment-none"
+   ],
+   "wheres": [
+    "(the page)"
+   ]
+  },
+  {
+   "check": "menu-toggle",
+   "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
+   "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
+   "fix": "use the starter's button: <button class=\"nav__toggle\" type=\"button\" aria-expanded=\"false\" aria-label=\"Menu\">; system.js flips it",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "menu-toggle"
+   ],
+   "wheres": [
+    "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\""
+   ]
+  }
+ ],
+ "waived": [],
+ "warnCount": 4,
+ "at": "2026-12-17T18:27:30.337Z",
+ "session": "00acfc55-99ba-5003-83db-88fb7388c058"
+}
