@@ -76,7 +76,8 @@
   .order__body > * { margin: 0; }
   .order__body p:not(.t-label) { font-size: 16px; line-height: 26px; }
   /* the name set large wraps to two lines on a phone instead of running past the edge */
-  @media (max-width: 639px) { .close__word { white-space: normal; overflow-wrap: normal; } .closing__cta .t-lead { overflow-wrap: break-word; } }
+  /* the client's own logo set large across the .wrap as the close */
+  .close__logo { display: block; width: 100%; height: auto; margin-top: auto; }
 </style>
 </head>
 <body>
@@ -240,7 +241,7 @@
         <div><h2 id="close-h">Order dinner from Molyko</h2><p class="t-lead">Delivery across Buea from 11:00, Tuesday to Sunday.</p></div>
         <a class="btn btn--primary" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20">Order on WhatsApp<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
       </div>
-      <p class="close__word" aria-hidden="true">Molyko Kitchen</p>
+      <img class="close__logo" src="assets/brand/logo.svg" alt="Molyko Kitchen, Buea, Cameroon" width="620" height="120" loading="lazy">
     </div>
     <div class="closing__links">
       <div class="grid">

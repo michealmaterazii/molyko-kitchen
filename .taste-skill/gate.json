@@ -136,6 +136,26 @@
    "stopHookActive": true,
    "decision": "allow",
    "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-17T18:50:26.689Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 10,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:50:29.373Z",
+   "mode": "hook",
+   "host": "claude",
+   "decision": "allow",
+   "reason": "blocked 7 times for this build before the gate was run by hand (7 in 6 hours here); stop allowed",
+   "stopHookActive": true
   }
  ],
  "max": 3,
@@ -150,35 +170,35 @@
   "start": "2026-12-17T18:23:04.409Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "91a244d30d6fb96e:da39a3ee",
+ "roundKey": "7665fccd6de38deb:da39a3ee",
  "roundFree": true,
- "idleFree": true,
- "blockKey": "91a244d30d6fb96e:da39a3ee",
- "fp": "91a244d30d6fb96e",
+ "idleFree": false,
+ "blockKey": "7665fccd6de38deb:da39a3ee",
+ "fp": "7665fccd6de38deb",
  "page": "index.html",
  "found": {
   "fails": [
    {
-    "check": "cta",
-    "where": "section#order \"Three ways to order\"",
-    "msg": "the last section before the footer ends with no button",
-    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+    "check": "cut-text",
+    "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\"",
+    "msg": "cut 47px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
+    "fix": "give the text room: no overflow clipping a line, no line past its box",
     "widths": [
      1440,
      390
     ],
     "from": "consistency",
     "ids": [
-     "cta"
+     "cut-text"
     ],
     "wheres": [
-     "section#order \"Three ways to order\""
+     "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\""
     ]
    },
    {
     "check": "phone-number",
     "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
-    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 8 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
+    "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 9 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
     "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
     "widths": [
      1440
@@ -221,6 +241,22 @@
     ],
     "wheres": [
      "section#kitchen > div.wrap > div.grid.trio"
+    ]
+   },
+   {
+    "check": "scroll-reveal",
+    "where": "div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary \"Order on WhatsApp\"",
+    "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+    "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+    "widths": [
+     390
+    ],
+    "from": "consistency",
+    "ids": [
+     "scroll-reveal"
+    ],
+    "wheres": [
+     "div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary \"Order on WhatsApp\""
     ]
    },
    {
@@ -327,10 +363,21 @@
     "from": "consistency"
    },
    {
-    "check": "copy-actions",
-    "where": "(the page)",
-    "msg": "the main action \"Order on WhatsApp\" does not read word for word the same in the closing section",
-    "fix": "few actions, one wording: at most 2 in the hero, the main action word for word in nav, hero and close",
+    "check": "section-gaps",
+    "where": "section#menu / section#kitchen",
+    "msg": "217px between these sections, -27% against the median 299px of gaps at a change of ground",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440,
+     390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#kitchen / section#order",
+    "msg": "195px between these sections, -35% against the median 299px",
+    "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440
     ],
@@ -358,12 +405,21 @@
    },
    {
     "check": "photo-set",
-    "where": "article.order.span-4:nth-of-type(1) > a.order__photo > figure.pl-photo > img \"order-delivery.webp\"",
-    "msg": "7 photographs in more than one look: lightness from 0.24 to 0.65; saturation from 0.16 to 0.65; the odd one out is order-delivery.webp",
+    "where": "div.grid.trio > a.trio__item.span-3 > figure.pl-photo > img \"kitchen-room.webp\"",
+    "msg": "4 photographs in more than one look: saturation from 0.16 to 0.65; the odd one out is kitchen-room.webp",
     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
     "widths": [
-     1440,
-     390
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "photo-credit",
+    "where": "(the page text)",
+    "msg": "1 library source (unsplash): the page credits unsplash; confirm each shows the client's own product, place or people",
+    "fix": "confirm the library photograph shows the client's own product, place or people; otherwise replace it",
+    "widths": [
+     1440
     ],
     "from": "consistency"
    },
@@ -430,7 +486,7 @@
    {
     "check": "assumed",
     "where": "div.visit.visit--card > div.visit__cols:nth-of-type(2) > div.visit__col:nth-of-type(2) > dl.hours \"Tue to Thu 11:00 to 22:00 Fri and Sat 11\"",
-    "msg": "11 facts marked as assumed, for the report: \"Tue to Thu 11:00 to 22:00 Fri and Sat 11:00 to 23:30 Sun 12:\", \"1,000 FCFA\", \"4,500\", \"3,500\", \"4,000\", \"5,000\", \"2,500\", \"6,000\", \"6,500\", \"1,500\" and more",
+    "msg": "12 facts marked as assumed, for the report: \"Tue to Thu 11:00 to 22:00 Fri and Sat 11:00 to 23:30 Sun 12:\", \"1,000 FCFA\", \"4,500\", \"3,500\", \"4,000\", \"5,000\", \"2,500\", \"6,000\", \"6,500\", \"1,500\" and more",
     "fix": "list each assumed fact in the report for the client to confirm, or take it from the brief",
     "widths": [
      1440
@@ -458,20 +514,20 @@
     "from": "consistency"
    },
    {
-    "check": "section-gaps",
-    "where": "section#menu / section#kitchen",
-    "msg": "330px between these sections, +51% against the median 219px of gaps at a change of ground",
-    "fix": "use one gap between sections (all within 25% of each other)",
+    "check": "proximity",
+    "where": "section#visit > div.wrap.grid > figure.pl-photo.pl-photo--end \"Visit Molyko Buea, South-West Region See\"",
+    "msg": "stacked at this width, the visual starts 22px under the text and buttons above it (\"Visit Molyko Buea, South-West \"): it reads glued to them",
+    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
     "widths": [
      390
     ],
     "from": "consistency"
    },
    {
-    "check": "proximity",
-    "where": "section#visit > div.wrap.grid > figure.pl-photo.pl-photo--end \"Visit Molyko Buea, South-West Region See\"",
-    "msg": "stacked at this width, the visual starts 22px under the text and buttons above it (\"Visit Molyko Buea, South-West \"): it reads glued to them",
-    "fix": "give the stacked split the section's own gap between text and visual (40px or more on a phone)",
+    "check": "photo-set",
+    "where": "article.order.span-4:nth-of-type(1) > a.order__photo > figure.pl-photo > img \"order-delivery.webp\"",
+    "msg": "8 photographs in more than one look: lightness from 0.26 to 0.66; saturation from 0.16 to 0.64; the odd one out is order-delivery.webp",
+    "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
     "widths": [
      390
     ],
@@ -499,32 +555,32 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 84,
-   "layout": 3
+   "consistency": 90,
+   "layout": 4
   }
  },
  "open": [
   {
-   "check": "cta",
-   "where": "section#order \"Three ways to order\"",
-   "msg": "the last section before the footer ends with no button",
-   "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
+   "check": "cut-text",
+   "where": "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\"",
+   "msg": "cut 47px at the top by the overflow of footer#contact > div.wrap > div.closing__cta.close--word > p.close__word",
+   "fix": "give the text room: no overflow clipping a line, no line past its box",
    "widths": [
     1440,
     390
    ],
    "from": "consistency",
    "ids": [
-    "cta"
+    "cut-text"
    ],
    "wheres": [
-    "section#order \"Three ways to order\""
+    "footer#contact > div.wrap > div.closing__cta.close--word > p.close__word \"Molyko Kitchen\""
    ]
   },
   {
    "check": "phone-number",
    "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"https://wa.me/237650304701?text=Hello%20\"",
-   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 8 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
+   "msg": "a WhatsApp link calls a number in a real dialable format: \"https://wa.me/237650304701?text=Hello%20\"; a visitor can dial it and reach a stranger (and 9 more like it: div.hero-text > div.hero__text > div.btn-row > a.btn.btn--primary, div.wrap > div.grid.orders > article.order.span-4:nth-of-type(1) > a.order__photo, div.grid.orders > article.order.span-4:nth-of-type(1) > div.order__body > a.link, ...)",
    "fix": "drop the number and its tel: link (a \"Request a call\" form may stand in), unless the brief gives the number",
    "widths": [
     1440
@@ -567,6 +623,22 @@
    ],
    "wheres": [
     "section#kitchen > div.wrap > div.grid.trio"
+   ]
+  },
+  {
+   "check": "scroll-reveal",
+   "where": "div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary \"Order on WhatsApp\"",
+   "msg": "starts \"color\" (0.1 s) the moment it is scrolled into view (an IntersectionObserver)",
+   "fix": "show it at rest: no fade, rise or unmask when it is scrolled into view",
+   "widths": [
+    390
+   ],
+   "from": "consistency",
+   "ids": [
+    "scroll-reveal"
+   ],
+   "wheres": [
+    "div.wrap > div.closing__cta.close--word > div.section-head--split > a.btn.btn--primary \"Order on WhatsApp\""
    ]
   },
   {
@@ -651,7 +723,7 @@
   }
  ],
  "waived": [],
- "warnCount": 19,
- "at": "2026-12-17T18:45:49.563Z",
+ "warnCount": 21,
+ "at": "2026-12-17T18:50:26.690Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }
