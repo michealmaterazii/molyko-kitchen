@@ -88,6 +88,30 @@
    "stopHookActive": true,
    "decision": "allow",
    "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
+  },
+  {
+   "at": "2026-12-17T18:42:05.575Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 10,
+   "round": 0,
+   "reused": false,
+   "stopHookActive": false,
+   "decision": "block",
+   "reason": "10 FAILs remain (not a round: the gate has not been run by hand in this build yet):"
+  },
+  {
+   "at": "2026-12-17T18:42:07.944Z",
+   "mode": "hook",
+   "host": "claude",
+   "status": "fail",
+   "fails": 10,
+   "round": 0,
+   "reused": true,
+   "stopHookActive": true,
+   "decision": "allow",
+   "reason": "nothing changed since the last block; this stop is allowed once without a round (a question to the user)"
   }
  ],
  "max": 3,
@@ -102,17 +126,17 @@
   "start": "2026-12-17T18:23:04.409Z",
   "by": "gate.mjs --start"
  },
- "roundKey": "f26bcc03b6a1aaa4:da39a3ee",
+ "roundKey": "305c921d2e9c372b:da39a3ee",
  "roundFree": true,
  "idleFree": true,
- "blockKey": "f26bcc03b6a1aaa4:da39a3ee",
- "fp": "f26bcc03b6a1aaa4",
+ "blockKey": "305c921d2e9c372b:da39a3ee",
+ "fp": "305c921d2e9c372b",
  "page": "index.html",
  "found": {
   "fails": [
    {
     "check": "cta",
-    "where": "section#menu \"Menu and prices\"",
+    "where": "section#kitchen \"Our kitchen\"",
     "msg": "the last section before the footer ends with no button",
     "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
     "widths": [
@@ -124,23 +148,7 @@
      "cta"
     ],
     "wheres": [
-     "section#menu \"Menu and prices\""
-    ]
-   },
-   {
-    "check": "links",
-    "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\"",
-    "msg": "\"Kitchen\" goes to #kitchen, which is not on this page",
-    "fix": "point every link at a real section, page or file",
-    "widths": [
-     1440
-    ],
-    "from": "consistency",
-    "ids": [
-     "links"
-    ],
-    "wheres": [
-     "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\""
+     "section#kitchen \"Our kitchen\""
     ]
    },
    {
@@ -224,6 +232,22 @@
     ]
    },
    {
+    "check": "row-lines",
+    "where": "section#kitchen > div.wrap > div.grid.trio",
+    "msg": "a row of 3 items: its items are 608/384/212px tall, not one height (2px either way) (SR-7)",
+    "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+    "widths": [
+     1440
+    ],
+    "from": "consistency",
+    "ids": [
+     "row-lines"
+    ],
+    "wheres": [
+     "section#kitchen > div.wrap > div.grid.trio"
+    ]
+   },
+   {
     "check": "menu-toggle",
     "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
     "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
@@ -254,6 +278,22 @@
     "wheres": [
      "#menu p \"Prices in FCFA, each plate with \""
     ]
+   },
+   {
+    "check": "edge-left",
+    "where": "#kitchen p \"Ndolé simmers with groundnut pas\"",
+    "msg": "starts at x 799.9; the lines are 120 and the column starts",
+    "fix": "start it on the .wrap left line",
+    "widths": [
+     1440
+    ],
+    "from": "layout",
+    "ids": [
+     "edge-left"
+    ],
+    "wheres": [
+     "#kitchen p \"Ndolé simmers with groundnut pas\""
+    ]
    }
   ],
   "warns": [
@@ -280,12 +320,22 @@
    },
    {
     "check": "section-gaps",
-    "where": "section#visit / section#menu",
-    "msg": "uneven space at the edge of a band: 192px outside its edge, 118px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "where": "section#menu / section#kitchen",
+    "msg": "217px between these sections, -27% against the median 299px of gaps at a change of ground",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      1440,
      390
+    ],
+    "from": "consistency"
+   },
+   {
+    "check": "section-gaps",
+    "where": "section#visit / section#menu",
+    "msg": "uneven space at the edge of a band: 192px outside its edge, 118px inside it (the space on either side of a change of ground reads as one gap only when the two match)",
+    "fix": "use one gap between sections (all within 25% of each other)",
+    "widths": [
+     1440
     ],
     "from": "consistency"
    },
@@ -301,8 +351,8 @@
    },
    {
     "check": "photo-set",
-    "where": "section#visit > div.wrap.grid > figure.pl-photo.pl-photo--end > img \"visit-room.webp\"",
-    "msg": "4 photographs in more than one look: saturation from 0.16 to 0.51; the odd one out is visit-room.webp",
+    "where": "div.grid.trio > a.trio__item.span-3 > figure.pl-photo > img \"kitchen-room.webp\"",
+    "msg": "6 photographs in more than one look: saturation from 0.16 to 0.65; the odd one out is kitchen-room.webp",
     "fix": "grade the photographs to one look (light, colour, warmth), or replace the odd one out",
     "widths": [
      1440,
@@ -351,6 +401,16 @@
     "from": "consistency"
    },
    {
+    "check": "nav-current",
+    "where": "header.nav.nav--split",
+    "msg": "the nav stays on screen with 4 links to the page's sections, but never marks the one you are in (no link changes as the page scrolls)",
+    "fix": "mark the link of the section on screen (a colour, a weight or a line under it) as the visitor scrolls",
+    "widths": [
+     1440
+    ],
+    "from": "consistency"
+   },
+   {
     "check": "action-repeat",
     "where": "header.nav.nav--split > div.wrap.nav__bar > div.nav__actions > a.btn.btn--primary \"order on whatsapp\"",
     "msg": "\"order on whatsapp\" shows 2 times on the first screen at 1440px (nav, hero): the nav's button and the hero's; nothing else on the screen may repeat it",
@@ -383,7 +443,7 @@
    {
     "check": "section-gaps",
     "where": "main#top > section.hero.hero--place / section#visit",
-    "msg": "119px between these sections, -27% against the median 163px",
+    "msg": "119px between these sections, -43% against the median 207px",
     "fix": "use one gap between sections (all within 25% of each other)",
     "widths": [
      390
@@ -431,14 +491,14 @@
   ],
   "crashed": [],
   "seconds": {
-   "consistency": 65,
-   "layout": 4
+   "consistency": 75,
+   "layout": 3
   }
  },
  "open": [
   {
    "check": "cta",
-   "where": "section#menu \"Menu and prices\"",
+   "where": "section#kitchen \"Our kitchen\"",
    "msg": "the last section before the footer ends with no button",
    "fix": "add the action: a button in the hero, one on every priced item, one in the closing section",
    "widths": [
@@ -450,23 +510,7 @@
     "cta"
    ],
    "wheres": [
-    "section#menu \"Menu and prices\""
-   ]
-  },
-  {
-   "check": "links",
-   "where": "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\"",
-   "msg": "\"Kitchen\" goes to #kitchen, which is not on this page",
-   "fix": "point every link at a real section, page or file",
-   "widths": [
-    1440
-   ],
-   "from": "consistency",
-   "ids": [
-    "links"
-   ],
-   "wheres": [
-    "div.wrap.nav__bar > nav.nav__links > div.nav__item:nth-of-type(2) > a.nav__link \"Kitchen\""
+    "section#kitchen \"Our kitchen\""
    ]
   },
   {
@@ -550,6 +594,22 @@
    ]
   },
   {
+   "check": "row-lines",
+   "where": "section#kitchen > div.wrap > div.grid.trio",
+   "msg": "a row of 3 items: its items are 608/384/212px tall, not one height (2px either way) (SR-7)",
+   "fix": "start the row's first item on the container's left line and end its last on the right line, every item one height",
+   "widths": [
+    1440
+   ],
+   "from": "consistency",
+   "ids": [
+    "row-lines"
+   ],
+   "wheres": [
+    "section#kitchen > div.wrap > div.grid.trio"
+   ]
+  },
+  {
    "check": "menu-toggle",
    "where": "header.nav.nav--split > div.wrap.nav__bar > button.nav__toggle \"Menu\"",
    "msg": "the menu button keeps aria-expanded=\"false\" after a click: its state never changes (system.js flips it on .nav__toggle)",
@@ -580,10 +640,26 @@
    "wheres": [
     "#menu p \"Prices in FCFA, each plate with \""
    ]
+  },
+  {
+   "check": "edge-left",
+   "where": "#kitchen p \"Ndolé simmers with groundnut pas\"",
+   "msg": "starts at x 799.9; the lines are 120 and the column starts",
+   "fix": "start it on the .wrap left line",
+   "widths": [
+    1440
+   ],
+   "from": "layout",
+   "ids": [
+    "edge-left"
+   ],
+   "wheres": [
+    "#kitchen p \"Ndolé simmers with groundnut pas\""
+   ]
   }
  ],
  "waived": [],
- "warnCount": 17,
- "at": "2026-12-17T18:39:16.619Z",
+ "warnCount": 19,
+ "at": "2026-12-17T18:42:07.945Z",
  "session": "00acfc55-99ba-5003-83db-88fb7388c058"
 }

@@ -68,6 +68,13 @@
   .trio { align-items: start; }
   .trio__item { display: block; overflow: hidden; }
   @media (max-width: 1023px) { .trio__item.span-5 { grid-column: 1 / -1; } .trio__item.span-4, .trio__item.span-3 { grid-column: span 6; } .trio__item .pl-photo { --pl-r: 1 !important; } .trio__item.span-5 .pl-photo { --pl-r: 1.3333 !important; } }
+  /* orders: three kinds, a 4:3 photograph each, a hairline, then the words */
+  .order__head { margin-bottom: 56px; }
+  .order__head p { margin: 0; }
+  .order__photo { display: block; overflow: hidden; }
+  .order__body { border-top: 1px solid var(--line); margin-top: var(--s-5); padding-top: var(--s-5); display: grid; gap: var(--s-3); justify-items: start; }
+  .order__body > * { margin: 0; }
+  .order__body p:not(.t-label) { font-size: 16px; line-height: 26px; }
 </style>
 </head>
 <body>
@@ -181,6 +188,44 @@
         <a class="trio__item span-5" href="#menu"><figure class="pl-photo" style="--pl-r: .8"><img src="assets/photos-mk/kitchen-plating.webp" alt="A chef in whites garnishing a small plate with fresh herbs" loading="lazy"></figure></a>
         <a class="trio__item span-4" href="#menu"><figure class="pl-photo" style="--pl-r: 1"><img src="assets/photos-mk/kitchen-pots.webp" alt="Stews and greens served in rows of clay pots" loading="lazy"></figure></a>
         <a class="trio__item span-3" href="#menu"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/kitchen-room.webp" alt="A chef at the pass of a kitchen in low evening sun" loading="lazy"></figure></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="order" aria-labelledby="order-h">
+    <div class="wrap">
+      <div class="section-head--row order__head">
+        <h2 id="order-h">Three ways to order</h2>
+        <p>Every order goes through WhatsApp, with the total in the reply. <a class="link" href="#menu">See the prices</a></p>
+      </div>
+      <div class="grid orders">
+        <article class="order span-4">
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20delivery%20to%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-delivery.webp" alt="Plantain fries, puff-puff, a pepper dip, fufu with egusi and jollof rice in bowls" loading="lazy"></figure></a>
+          <div class="order__body">
+            <p class="t-label">Delivery</p>
+            <h3 class="t-card">Delivers across Buea</h3>
+            <p>Send your order and address on WhatsApp. Delivery costs <span data-assumed>1,000 FCFA</span> anywhere in Buea.</p>
+            <a class="link" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20delivery%20to%3A%20">Order for delivery</a>
+          </div>
+        </article>
+        <article class="order span-4">
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20pick-up%20at%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-pickup.webp" alt="Grilled fish with fried plantain, sliced onion, cucumber and lime" loading="lazy"></figure></a>
+          <div class="order__body">
+            <p class="t-label">Pick-up</p>
+            <h3 class="t-card">Packs your order to collect</h3>
+            <p>Message the time you will come, and collect it hot from the kitchen in Molyko.</p>
+            <a class="link" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%20for%20pick-up%20at%3A%20">Order for pick-up</a>
+          </div>
+        </article>
+        <article class="order span-4">
+          <a class="order__photo" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20reserve%20a%20table%20for%3A%20"><figure class="pl-photo" style="--pl-r: 1.3333"><img src="assets/photos-mk/order-table.webp" alt="A dining room with wicker chairs, white tablecloths and hanging rattan lamps" loading="lazy"></figure></a>
+          <div class="order__body">
+            <p class="t-label">A table</p>
+            <h3 class="t-card">Keeps a table for you</h3>
+            <p>Send the day, the time and how many. Tables for two to ten guests.</p>
+            <a class="link" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20reserve%20a%20table%20for%3A%20">Reserve a table</a>
+          </div>
+        </article>
       </div>
     </div>
   </section>
