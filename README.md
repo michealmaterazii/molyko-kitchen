@@ -23,6 +23,7 @@ Molyko Kitchen is not a real business. It is a portfolio project that shows how 
 
 | | |
 |---|---|
+| Logo | Mount Cameroon (Fako, above Buea) rising from a serving bowl, with gold steam. Files in `assets/brand/`: SVG logos for light and dark grounds, the mark alone, the favicon and a 1080 px profile picture |
 | Look | The classic premium restaurant site, at the level of Ikoyi, Akoko and Eleven Madison Park: the food photo does the selling and everything else steps back |
 | Layout | Split screen: white content on the left, one tall food photograph on the right. On a phone, the headline and order button come first |
 | Colours | Bright white `#f8f8f7`, green-black ink `#0b1f19`, deep forest green `#08281a` for actions, muted gold `#b89a59` for fine line icons only |
