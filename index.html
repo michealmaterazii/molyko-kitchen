@@ -2,102 +2,100 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Molyko Kitchen | Cameroonian kitchen in Molyko, Buea</title>
-  <meta name="description" content="Ndolé, soya and grilled fish from a kitchen in Molyko, brought hot to your door anywhere in Buea. A concept website by materazii Micheal.">
-  <meta name="theme-color" content="#0f0d0a">
-
-  <meta property="og:title" content="Molyko Kitchen">
-  <meta property="og:description" content="Cameroonian cooking, served with ceremony. A concept restaurant website by materazii Micheal.">
-  <meta property="og:image" content="images/hero.jpg">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
-  <script>
-    /* skip the opening curtain if it already played in this visit (runs before the first paint) */
-    try { if (sessionStorage.getItem("mk-intro")) document.documentElement.classList.add("no-intro"); sessionStorage.setItem("mk-intro", "1"); } catch (e) {}
-  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Molyko Kitchen · Cameroonian cooking in Buea</title>
+  <meta name="description" content="Ndolé, eru, soya and grilled fish, cooked to a fine-dining standard in Molyko, Buea. Order on WhatsApp for delivery or pickup, or reserve a table. A concept project.">
+  <meta name="theme-color" content="#f8f8f7">
+  <link rel="preload" href="fonts/junge-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/hanken-grotesk-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Opening curtain: plays once per visit -->
-  <div class="intro" aria-hidden="true">
-    <div class="intro__inner">
-      <p class="intro__name"><span>Molyko <i>Kitchen</i></span></p>
-      <div class="intro__rule"></div>
-    </div>
-  </div>
-
-  <!-- Top bar -->
   <header class="bar">
-    <nav class="bar__links" aria-label="Main">
-      <a class="label roll" href="#menu"><span data-text="Menu">Menu</span></a>
-      <a class="label roll" href="#kitchen"><span data-text="Our kitchen">Our kitchen</span></a>
-      <a class="label roll" href="#visit"><span data-text="Visit">Visit</span></a>
-    </nav>
-
-    <a class="wordmark" href="#main" aria-label="Molyko Kitchen, back to top">Molyko <i>Kitchen</i></a>
-
-    <div class="bar__end">
-      <a class="label roll bar__order" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order"><span data-text="Order now">Order now</span></a>
-      <button class="label menu-btn" type="button" aria-expanded="false" aria-controls="sheet">
-        <span class="menu-btn__word">Menu</span><span class="menu-btn__lines" aria-hidden="true"></span>
-      </button>
-    </div>
-  </header>
-
-  <!-- Phone menu -->
-  <div class="sheet" id="sheet">
-    <nav class="sheet__links" aria-label="Main">
+    <a class="wordmark" href="./" aria-label="Molyko Kitchen, home">Molyko Kitchen</a>
+    <nav class="nav" aria-label="Main">
       <a href="#menu">Menu</a>
       <a href="#kitchen">Our kitchen</a>
       <a href="#visit">Visit</a>
     </nav>
-    <div class="sheet__foot">
-      <a class="btn" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order">
-        Order on WhatsApp
-        <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg>
-      </a>
-      <p class="label">Molyko, Buea · Daily 10:00 to 22:00</p>
-    </div>
-  </div>
+    <a class="btn btn--solid btn--small" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20" target="_blank" rel="noopener">
+      <svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+      <span>Order on WhatsApp</span>
+    </a>
+  </header>
 
   <main id="main">
-    <!-- Hero -->
-    <section class="hero">
-      <div class="hero__media">
-        <img class="hero__img" src="images/hero.jpg" width="1600" height="1067"
-             alt="A candlelit dinner table set with plates, glasses and bread" fetchpriority="high">
-      </div>
-
-      <div class="hero__inner">
-        <p class="hero__meta label"><span>Molyko, Buea</span><span>Open daily 10:00 to 22:00</span></p>
-
-        <h1>
-          <span class="line"><span>Cameroonian</span></span>
-          <span class="line"><span>cooking, <em>served</em></span></span>
-          <span class="line"><span>with ceremony.</span></span>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <h1 id="hero-title" class="hero__title">
+          <span class="line">Ndolé, eru and soya,</span>
+          <span class="line">cooked like it matters.</span>
         </h1>
 
-        <div class="hero__foot">
-          <p class="hero__lead">Ndolé, soya and grilled fish from a kitchen in Molyko, brought hot to your door anywhere in Buea.</p>
-          <div class="hero__actions">
-            <a class="link label" href="#menu">See the menu</a>
-            <a class="btn magnetic" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order">
-              Order on WhatsApp
-              <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg>
-            </a>
-          </div>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order%3A%20" target="_blank" rel="noopener">
+            <svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>
+            <span>Order on WhatsApp</span>
+          </a>
+          <a class="btn btn--line" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20reserve%20a%20table%20for%20" target="_blank" rel="noopener">
+            <svg class="ico ico--btn" viewBox="0 0 32 32" aria-hidden="true"><use href="#i-cal"/></svg>
+            <span>Reserve a table</span>
+          </a>
         </div>
+
+        <ul class="dishes" aria-label="From the menu">
+          <li class="dish">
+            <svg class="ico" viewBox="0 0 48 40" aria-hidden="true"><use href="#i-bowl-leaf"/></svg>
+            <span class="dish__name">Ndolé with plantain</span>
+            <span class="dish__price">4,500 FCFA</span>
+          </li>
+          <li class="dish">
+            <svg class="ico" viewBox="0 0 48 40" aria-hidden="true"><use href="#i-bowl-fufu"/></svg>
+            <span class="dish__name">Eru and fufu</span>
+            <span class="dish__price">3,500 FCFA</span>
+          </li>
+          <li class="dish">
+            <svg class="ico" viewBox="0 0 48 40" aria-hidden="true"><use href="#i-fish"/></svg>
+            <span class="dish__name">Grilled fish</span>
+            <span class="dish__price">6,000 FCFA</span>
+          </li>
+          <li class="dish">
+            <svg class="ico" viewBox="0 0 48 40" aria-hidden="true"><use href="#i-chilli"/></svg>
+            <span class="dish__name">Soya with suya pepper</span>
+            <span class="dish__price">2,500 FCFA</span>
+          </li>
+        </ul>
+
+        <p class="hero__note">Delivering across Buea · Concept project by materazii Micheal</p>
       </div>
 
-      <div class="hero__cue" aria-hidden="true"><span class="label">Scroll</span><i></i></div>
+      <figure class="hero__photo">
+        <picture>
+          <source srcset="assets/plates/photo.webp" type="image/webp">
+          <img src="assets/plates/photo.png" width="1100" height="1650" alt="Grilled skewers, charred peppers and roast meats with small bowls of sauce on a dark table">
+        </picture>
+      </figure>
     </section>
   </main>
 
-  <script src="js/main.js"></script>
+  <footer class="foot">
+    <p>Molyko Kitchen is a concept project, designed and built by materazii Micheal. Prices are illustrative.</p>
+    <p>Photo: <a href="https://unsplash.com/photos/grilled-meat-and-vegetable-on-the-table-UC0HZdUitWY" target="_blank" rel="noopener">Victoria Shes on Unsplash</a>.</p>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" d="M4.2 19.8l1.1-3.9A8.4 8.4 0 1 1 8.4 19z"/><path fill="currentColor" d="M9.1 7.6c.2-.4.4-.4.7-.4h.5c.2 0 .4 0 .6.4l.7 1.7c.1.2.1.4 0 .6l-.5.6c-.1.2-.2.3 0 .6.4.7 1 1.4 1.7 1.9.5.4 1 .6 1.3.7.2.1.4 0 .5-.1l.6-.8c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3 0 1-.4 1.4-.4.5-1.3 1-2 1-.8 0-2.2-.3-3.9-1.8-2-1.7-2.7-3.6-2.9-4.3-.2-.8 0-1.7.5-2.2z"/></symbol>
+      <symbol id="i-cal" viewBox="0 0 32 32"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="4" y="6.5" width="24" height="21.5" rx="2.5"/><path d="M4 12.5h24M10 3.5v6M22 3.5v6"/></g><g fill="currentColor"><circle cx="10" cy="17.5" r="1.2"/><circle cx="16" cy="17.5" r="1.2"/><circle cx="22" cy="17.5" r="1.2"/><circle cx="10" cy="22.5" r="1.2"/><circle cx="16" cy="22.5" r="1.2"/><circle cx="22" cy="22.5" r="1.2"/></g></symbol>
+      <symbol id="i-bowl-leaf" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h42c0 9-8.5 15-21 15S3 30 3 21z"/><path d="M15 36.5h18"/><path d="M24 20c0-6 3-11 10-13-1 7-4 12-10 13z"/><path d="M24 20c3-4 6-7 9-10"/><path d="M21 20c0-4-2-7-6-8 0 4 2 7 6 8z"/></g></symbol>
+      <symbol id="i-bowl-fufu" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 22h42c0 8.5-8.5 14-21 14S3 30.5 3 22z"/><path d="M15 36.5h18"/><path d="M11 22c0-7 6-12 13-12s13 5 13 12"/><path d="M17 15.5c1.5-1 3-1.5 4.5-1.6"/></g></symbol>
+      <symbol id="i-fish" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 20c5-8 13-11 21-11 7 0 11 5 13 11-2 6-6 11-13 11-8 0-16-3-21-11z"/><path d="M40 20l5-6v12z"/><circle cx="31.5" cy="17.5" r="1.4"/><path d="M14 16c2 2.5 2 5.5 0 8M19.5 13.5c2.5 3.5 2.5 9.5 0 13"/></g></symbol>
+      <symbol id="i-chilli" viewBox="0 0 48 40"><g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M33 9c1.5-3 4-5 7-5"/><path d="M29 11c3-2 7-1 8 3 1.5 6-2 13-9 18-5 3.5-12 5-17 4-2-.4-2-2 0-2.6 8-2.6 13-8 15-16 .5-2.5 1-4.6 3-6.4z"/></g></symbol>
+    </defs>
+  </svg>
+
 </body>
 </html>

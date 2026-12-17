@@ -2,7 +2,7 @@
 
 **A concept restaurant website, designed and built by materazii Micheal.**
 
-Molyko Kitchen is not a real business. It is a portfolio project that shows how a Cameroonian restaurant in Buea could look and sell online: a luxury, candlelit look, ordering straight to WhatsApp, and a site that feels just as good on a phone.
+Molyko Kitchen is not a real business. It is a portfolio project that shows how a Cameroonian restaurant in Buea could look and sell online: a calm, classic fine-dining look, ordering straight to WhatsApp, and a site that feels just as good on a phone.
 
 **Live site:** https://michealmaterazii.github.io/molyko-kitchen/
 
@@ -12,7 +12,7 @@ Molyko Kitchen is not a real business. It is a portfolio project that shows how 
 
 ## Built so far
 
-- [x] Top bar and hero, with the opening animation and the phone menu
+- [x] Top bar and opening screen: headline, WhatsApp order and table booking, a short menu, and the food photo
 - [ ] Menu
 - [ ] Our kitchen
 - [ ] Delivery areas
@@ -23,10 +23,11 @@ Molyko Kitchen is not a real business. It is a portfolio project that shows how 
 
 | | |
 |---|---|
-| Look | "Night service": a candlelit room after dark |
-| Colours | Warm near-black `#0f0d0a`, ivory `#efe7da`, one brass accent `#c9a46b` |
-| Fonts | [Bodoni Moda](https://fonts.google.com/specimen/Bodoni+Moda) for headlines, [Jost](https://fonts.google.com/specimen/Jost) for text |
-| Motion | A short opening curtain, headline lines that rise in one wave, rolling menu links, a button that leans toward the pointer, a slow candle glow. Everything rests when the visitor's device asks for reduced motion. |
+| Look | The classic premium restaurant site, at the level of Ikoyi, Akoko and Eleven Madison Park: the food photo does the selling and everything else steps back |
+| Layout | Split screen: white content on the left, one tall food photograph on the right. On a phone, the headline and order button come first |
+| Colours | Bright white `#f8f8f7`, green-black ink `#0b1f19`, deep forest green `#08281a` for actions, muted gold `#b89a59` for fine line icons only |
+| Fonts | [Junge](https://fonts.google.com/specimen/Junge) for headings, [Hanken Grotesk](https://fonts.google.com/specimen/Hanken+Grotesk) for text. Both self-hosted |
+| Motion | One short entrance: the headline, buttons and menu rise in a quick wave and the photo settles in. Buttons press down slightly when tapped. Everything stays still when the device asks for reduced motion |
 
 ## Built with
 
@@ -34,14 +35,14 @@ Plain HTML, CSS and JavaScript. No framework and no build step, so it loads fast
 
 ```
 index.html      the page
-css/style.css   all styles, one section after another
-js/main.js      the phone menu and the small mouse effects
-images/         photographs
+css/site.css    all styles
+fonts/          self-hosted web fonts
+assets/plates/  photographs
 ```
 
 ## Credits
 
-Photographs are free stand-ins from [Unsplash](https://unsplash.com), used under the Unsplash licence. A real client's own photographs would replace them.
+Photographs are real, free stand-ins from [Unsplash](https://unsplash.com), used under the Unsplash licence: grilled skewers by [Victoria Shes](https://unsplash.com/photos/grilled-meat-and-vegetable-on-the-table-UC0HZdUitWY). A real client's own photographs would replace them.
 
 ---
 
