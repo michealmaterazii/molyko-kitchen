@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Molyko Kitchen | Cameroonian kitchen in Molyko, Buea</title>
+  <meta name="description" content="Ndolé, soya and grilled fish from a kitchen in Molyko, brought hot to your door anywhere in Buea. A concept website by materazii Micheal.">
+  <meta name="theme-color" content="#0f0d0a">
+
+  <meta property="og:title" content="Molyko Kitchen">
+  <meta property="og:description" content="Cameroonian cooking, served with ceremony. A concept restaurant website by materazii Micheal.">
+  <meta property="og:image" content="images/hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    /* skip the opening curtain if it already played in this visit (runs before the first paint) */
+    try { if (sessionStorage.getItem("mk-intro")) document.documentElement.classList.add("no-intro"); sessionStorage.setItem("mk-intro", "1"); } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Opening curtain: plays once per visit -->
+  <div class="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <p class="intro__name"><span>Molyko <i>Kitchen</i></span></p>
+      <div class="intro__rule"></div>
+    </div>
+  </div>
+
+  <!-- Top bar -->
+  <header class="bar">
+    <nav class="bar__links" aria-label="Main">
+      <a class="label roll" href="#menu"><span data-text="Menu">Menu</span></a>
+      <a class="label roll" href="#kitchen"><span data-text="Our kitchen">Our kitchen</span></a>
+      <a class="label roll" href="#visit"><span data-text="Visit">Visit</span></a>
+    </nav>
+
+    <a class="wordmark" href="#main" aria-label="Molyko Kitchen, back to top">Molyko <i>Kitchen</i></a>
+
+    <div class="bar__end">
+      <a class="label roll bar__order" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order"><span data-text="Order now">Order now</span></a>
+      <button class="label menu-btn" type="button" aria-expanded="false" aria-controls="sheet">
+        <span class="menu-btn__word">Menu</span><span class="menu-btn__lines" aria-hidden="true"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Phone menu -->
+  <div class="sheet" id="sheet">
+    <nav class="sheet__links" aria-label="Main">
+      <a href="#menu">Menu</a>
+      <a href="#kitchen">Our kitchen</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <div class="sheet__foot">
+      <a class="btn" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order">
+        Order on WhatsApp
+        <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg>
+      </a>
+      <p class="label">Molyko, Buea · Daily 10:00 to 22:00</p>
+    </div>
+  </div>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero__media">
+        <img class="hero__img" src="images/hero.jpg" width="1600" height="1067"
+             alt="A candlelit dinner table set with plates, glasses and bread" fetchpriority="high">
+      </div>
+
+      <div class="hero__inner">
+        <p class="hero__meta label"><span>Molyko, Buea</span><span>Open daily 10:00 to 22:00</span></p>
+
+        <h1>
+          <span class="line"><span>Cameroonian</span></span>
+          <span class="line"><span>cooking, <em>served</em></span></span>
+          <span class="line"><span>with ceremony.</span></span>
+        </h1>
+
+        <div class="hero__foot">
+          <p class="hero__lead">Ndolé, soya and grilled fish from a kitchen in Molyko, brought hot to your door anywhere in Buea.</p>
+          <div class="hero__actions">
+            <a class="link label" href="#menu">See the menu</a>
+            <a class="btn magnetic" href="https://wa.me/237650304701?text=Hello%20Molyko%20Kitchen%2C%20I%27d%20like%20to%20order">
+              Order on WhatsApp
+              <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M1 7h11M8 3l4 4-4 4"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__cue" aria-hidden="true"><span class="label">Scroll</span><i></i></div>
+    </section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
